@@ -115,7 +115,7 @@ An open-source memory of outcomes for coding agents. It records what was tried a
 <img height="170" src="https://streak-stats.demolab.com/?user=AshNicolus&theme=dark&hide_border=true&background=0D1117&ring=E62429&fire=E62429&currStreakLabel=E62429" alt="GitHub streak"/>
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AshNicolus&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E62429&text_color=C9D1D9" alt="Top languages"/>
-
+<img src="https://raw.githubusercontent.com/AshNicolus/AshNicolus/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt=""/>
 
 ### 🕸️ With great power comes great responsibility. So I ship.
